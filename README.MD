@@ -11,12 +11,12 @@
   </p>
 
     <!-- Badges -->
-<div align="center">
-  
-  [![TypeScript version][ts-badge]][typescript-5-4]
-  [![Node.js version][nodejs-badge]][nodejs]
+  <div align="center">
 
-</div>
+  ![TypeScript](https://img.shields.io/badge/TypeScript-5.4-blue.svg)
+  ![Node.js](https://img.shields.io/badge/Node.js-v20-green.svg)
+
+  </div>
 
 </div>
 
