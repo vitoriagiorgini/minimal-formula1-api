@@ -10,7 +10,7 @@
     A minimal REST API built with Node.js and TypeScript for accessing Formula 1 data.
   </p>
 
-    <!-- Badges -->
+    
   <div align="center">
 
   ![TypeScript](https://img.shields.io/badge/TypeScript-5.4-blue.svg)
