@@ -1,16 +1,16 @@
 <div align="center">
 
-  <img src="./.github/assets/blue-saiyan-bg.png" alt="Logo" height="200">
-  <h1 align="center"><strong>NODE BOILERPLATE - BLUE EDITION</strong></h1>
+  <img src="./.github/assets/f1-car.png" alt="Formula 1 Car" height="200">
+
+  <h1 align="center">
+    <strong>MINIMAL FORMULA 1 API</strong>
+  </h1>
+
   <p align="center">
-	  Don't start a new Node project from zero!<br> Use this simple <b>Nodejs</b> boilerplate with pre-configured <b>Typescript</b> in a modern way.
+    A minimal REST API built with Node.js and TypeScript for accessing Formula 1 data.
   </p>
 
-</div>
-
-<br />
-
-  <!-- Badges -->
+    <!-- Badges -->
 <div align="center">
   
   [![TypeScript version][ts-badge]][typescript-5-4]
@@ -18,64 +18,79 @@
 
 </div>
 
+</div>
+
+---
+
 # 🚀 Technologies
 
-This code source was developed with the following items:
+This project was built with:
 
-### 📦 Dependencies
+- Node.js
+- TypeScript
+- TSX
+- TSUP
 
-- [typescript][typescript-npm] - Superset for application scale JavaScript development
-- [tsx][tsx-npm] - TypeScript Execute (tsx): Enable Node.js to run TypeScript
-- [tsup][tsup-npm] - Bundle your TypeScript library with no config, powered by esbuild
-- [@types/node][@types/node-npm] - type definitions for node
+---
 
-### 📄 Files
+# 📦 Features
 
-- `.gitignore` - Ignore folders like node_modules
-- `.env` - Enviroment variables
-- `tsconfig.json` - Typescript configure Options
+- Drivers data
+- Teams data
+- Race information
+- REST API structure
+- Fast and minimal architecture
 
-### ⚡ Scripts
+---
 
-- `npm run dist`: Compiles TypeScript files to JavaScript in the dist directory.
-- `npm run start:dev`: Runs the server in development mode with environment variables loaded from the .env file.
-- `npm run start:watch`: Runs the server in development mode with support for automatic reload on file changes.
-- `npm run start:dist`: Compiles the project and runs the compiled version from the dist directory.
+# ⚙️ Installation
 
-# 👨‍💻 How To Use
+To run this project locally, you'll need:
 
-click in **[Use this template]** OR
-
-To clone and run this application, you'll need [Git](https://git-scm.com), [Node.js v20+](https://nodejs.org/en/) + [NPM v10+](https://nodejs.org/en/) installed on your computer. From your command line:
+- Git
+- Node.js v20+
+- NPM v10+
 
 ```bash
 # Clone this repository
-$ git clone https://github.com/felipeAguiarCode/node-blue-boilerplate
+git clone https://github.com/vitoriagiorgini/minimal-formula1-api.git
 
-# Go into the repository
-$ cd node-blue-boilerplate
+# Open the project folder
+cd minimal-formula1-api
 
 # Install dependencies
-$ npm install
+npm install
 ```
 
-## Author
+---
 
-| [<img src="https://avatars3.githubusercontent.com/u/37452836?s=96&v=4"><br><sub>Felipe Aguiar</sub>](https://github.com/felipeAguiarCode) |
-| :---------------------------------------------------------------------------------------------------------------------------------------: |
-|                                            [Linkedin](www.linkedin.com/in/felipe-aguiar-exe/)                                             |
+# ▶️ Running the project
 
-# Credits
+```bash
+# Development mode
+npm run start:dev
 
-icons by [Pino Lamanna][dribble-icon]
+# Watch mode
+npm run start:watch
 
-[typescript]: https://www.typescriptlang.org/
-[typescript-5-4]: https://www.typescriptlang.org/
-[ts-badge]: https://img.shields.io/badge/TypeScript-5.4-blue.svg
-[nodejs-badge]: https://img.shields.io/badge/Node.js->=%2020.00-blue.svg
-[nodejs]: https://nodejs.org/
-[dribble-icon]: https://dribbble.com/Schakalwal
-[typescript-npm]: https://www.npmjs.com/package/typescript
-[tsx-npm]: https://www.npmjs.com/package/tsx
-[tsup-npm]: https://www.npmjs.com/package/tsup
-[@types/node-npm]: https://www.npmjs.com/package/@types/node
+# Build project
+npm run dist
+```
+
+---
+
+# 📁 Project Structure
+
+```bash
+src/
+├── controllers
+├── routes
+├── services
+├── models
+```
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
